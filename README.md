@@ -85,19 +85,3 @@ The companies that invest in agent infrastructure today will have a significant 
 Ready to build your first production AI agent? [Omnithium](https://omnithium.ai) gives you the complete platform -- agent builder, visual workflows, governance, voice, and deployment -- so you can go from prototype to production in days, not months.
 
 Explore our [resources](https://omnithium.ai/resources) for deployment guides, case studies, and technical benchmarks.
-
----
-
-*Originally published on the [Omnithium Blog](https://omnithium.ai/blog/what-are-ai-agents-complete-guide).*
-
-📚 Explore more articles on the [Omnithium Blog](https://omnithium.ai/blog)
-
-🚀 [Get started with Omnithium](https://omnithium.ai/signup) | [Explore the platform](https://omnithium.ai/platform/) | [Book a demo](https://omnithium.ai/demo/) | [Resources](https://omnithium.ai/resources)
-
----
-
-**[Omnithium](https://omnithium.ai)** -- the AI agent platform for enterprises.
-
-📚 [Explore the Omnithium Blog](https://omnithium.ai/blog) for more insights.
-
-🚀 [Get started](https://omnithium.ai/signup) | [Explore the platform](https://omnithium.ai/platform/) | [Book a demo](https://omnithium.ai/demo/) | [Resources](https://omnithium.ai/resources)
